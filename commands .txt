@@ -1,0 +1,9 @@
+Definition of Commands:
+
+-git init = Start Tracking the current Folder and creates the hidden git folder
+-git status = Shows what has been changed and what's been staged
+-git add = Stages everything that has been changed for the next commit
+-git commits = Saves a permanent snapshot with a description
+-git Push= Sends your commits to GitHub
+-git Pull = Downloads the latest from GitHub
+-git log= Shows all your History of commits

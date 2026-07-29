@@ -1,0 +1,26 @@
+Reflectionary Point:
+
+What Did I learn Today?
+- Ilearned how to link my git to my GitHub
+- Learned how important are the 3 stages of Git as they affect what appears on my GitHub
+- The importance of git init
+
+What was the most challenging part?
+-Ensuring that all 3 stages are followed and finally linking all to GitHub.
+
+Why Is GitHub important?
+- It useful for backup
+- It allows easy collaboration as it tracks changes and updates
+- It can act as a portfolio that can be referenced when seeking jobs
+
+Three Stages of Git Stages
+-Stage 1 =Working Directory
+    This is the input area (desk) where nothing is tracked yet
+-Stage 2 = Staging area
+    This is where you have staged your desk work by using git add, getting yor work read to be committed
+-Stage 3 = Repository
+    This is the final stage(the postbox) where your work has been committed and using git commit and all that is saved permanently
+
+    Push vs Pull
+    Push = Sends commited work from the Repository to GitHub
+    Pull = Downloads from GitHub  the updated changes or forms

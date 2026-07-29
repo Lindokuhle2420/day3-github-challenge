@@ -1,0 +1,19 @@
+Definitions:
+
+Git
+- This a version control system that tracks and keeps every history of change that is made to a code
+
+GitHub
+-A cloud-based system used to store repositories made on Git. On this system developers can store projects, collaborate with other developers, share code and backup all kinds of work, almost use it as a cloud drive.
+ 
+ Repositories
+ - This Where Git save your committed work permanently
+
+ Push
+ - An option under Source Control option used to send your commits to GitHub
+ 
+ Pull
+ - An option under the Source Control option used to download the lates from GitHub
+
+ Source control
+ - A tab option that you can use to as an alternative instead of manually writing commands on a GitBash terminal 
